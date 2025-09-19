@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Perfect Day Together </title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="hearts">
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+            </div>
+            <h1 class="title"> Perfect Day Together</h1>
+            <p class="subtitle">A special plan just for us 💕</p>
+        </header>
+
+        <!-- Timeline Section -->
+        <div class="timeline">
+            <!-- Morning Activity -->
+            <div class="timeline-item" data-time="morning">
+                <div class="timeline-marker">
+                    <i class="fas fa-sun"></i>
+                </div>
+                <div class="timeline-content">
+                    <div class="time-badge">Morning</div>
+                    <h3>Murugan Temple Visit</h3>
+                    <p>Start our day with blessings and peace at the beautiful Murugan Temple</p>
+                    <div class="location-info">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>13, Jalan PJS 7/13, Bandar Sunway, Subang Jaya, 47600 Malaysia</span>
+                    </div>
+                    <div class="activity-icon">
+                        <i class="fas fa-temple-hindu"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lunch Activity -->
+            <div class="timeline-item" data-time="lunch">
+                <div class="timeline-marker">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <div class="timeline-content">
+                    <div class="time-badge">Lunch Time</div>
+                    <h3>Bean Brothers</h3>
+                    <p>Delicious lunch and productive coworking time together</p>
+                    <div class="location-info">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Jalan PJU 3/50, Sunway Damansara, 47810 Petaling Jaya, Selangor</span>
+                    </div>
+                    <div class="activity-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rest Time -->
+            <div class="timeline-item" data-time="rest">
+                <div class="timeline-marker">
+                    <i class="fas fa-bed"></i>
+                </div>
+                <div class="timeline-content">
+                    <div class="time-badge">Afternoon</div>
+                    <h3>Rest & Relaxation</h3>
+                    <p>Cozy rest time in my room - perfect for cuddles and relaxation</p>
+                    <div class="activity-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dinner Section -->
+            <div class="timeline-item dinner-section" data-time="dinner">
+                <div class="timeline-marker">
+                    <i class="fas fa-moon"></i>
+                </div>
+                <div class="timeline-content">
+                    <div class="time-badge">Evening</div>
+                    <h3>Dinner Options</h3>
+                    <p>I've prepared some amazing dinner choices for us to pick from!</p>
+                    
+                    <div class="dinner-options">
+                        <div class="dinner-option">
+                            <h4>Umac House</h4>
+                            <p>Cozy atmosphere with amazing food</p>
+                            <div class="restaurant-address">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>1, Jalan 12/5, Pjs 12, 46200 Petaling Jaya, Selangor</span>
+                            </div>
+                        </div>
+                        <div class="dinner-option">
+                            <h4>Khao Man Gai</h4>
+                            <p>Thai chicken rice specialty</p>
+                            <div class="restaurant-address">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>B-G, 23, Jalan PJU 1a/3j, Ara Damansara, 47301 Petaling Jaya, Selangor</span>
+                            </div>
+                        </div>
+                        <div class="dinner-option">
+                            <h4>Original Dum Biryani</h4>
+                            <p>Authentic biryani experience</p>
+                            <div class="restaurant-address">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>No.8 First floor, Jalan SS 2/61, SS 2, 47300 Petaling Jaya, Selangor</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer with Kisses -->
+        <footer class="footer">
+            <div class="kisses-container">
+                <h3>I want credits for this beautiful plan and presentation 💕</h3>
+                <h3>You may pay a kiss each one hour. 💕</h3>
+                <div class="kisses">
+                    <span class="kiss">💋</span>
+                    <span class="kiss">💋</span>
+                    <span class="kiss">💋</span>
+                    <span class="kiss">💋</span>
+                    <span class="kiss">💋</span>
+        </footer>
+    </div>
+
+    <!-- Restaurant Modal -->
+    <div id="restaurantModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-header">
+                <h2 id="modalTitle"></h2>
+            </div>
+            <div class="modal-body">
+                <div class="restaurant-gallery">
+                    <div class="main-image">
+                        <img id="modalMainImage" src="" alt="">
+                    </div>
+                    <div class="image-thumbnails">
+                        <img class="thumbnail active" src="" alt="">
+                        <img class="thumbnail" src="" alt="">
+                        <img class="thumbnail" src="" alt="">
+                    </div>
+                </div>
+                <div class="restaurant-info">
+                    <div class="menu-section">
+                        <h3><i class="fas fa-utensils"></i> Menu Highlights</h3>
+                        <ul id="menuList"></ul>
+                    </div>
+                    <div class="video-section">
+                        <h3><i class="fas fa-play-circle"></i> Restaurant Video</h3>
+                        <div class="video-placeholder">
+                            <i class="fas fa-play"></i>
+                            <p>Click to watch restaurant video</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
